@@ -46,7 +46,7 @@ and `codegen` commands that define the CLI surface.
 - `charly.yml` — the `playwright:` candy entity (the `require:` on `layer-nodejs`
   and the `check:` assertions).
 - `package.json` — pins the `playwright` npm package installed globally.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
